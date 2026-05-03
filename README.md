@@ -272,10 +272,3 @@ Please `yarn test` and `yarn lint` before pushing changes.
 
 Don't forget to add a **title** and a **description** explaining the issue you're trying to solve and your proposed solution.
 
-Screenshots and Gifs are VERY helpful to add to the PR for reviews.
-
-Please DO NOT format the files - we're trying to keep a unified syntax and keep the reviewing process fast and simple.
-
-## License
-
-React Native Calendars is MIT licensed
